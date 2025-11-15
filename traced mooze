@@ -139,7 +139,7 @@ local _0xPRESET = {
 getgenv().Mooze = {
     Global = {
         Enabled = true,
-        Keybind = "C"
+        Keybind = "Q"
     },
     ["Trigger Bot"] = {
         Enabled = false,
