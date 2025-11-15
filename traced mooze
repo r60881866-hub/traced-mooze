@@ -139,7 +139,7 @@ local _0xPRESET = {
 getgenv().Mooze = {
     Global = {
         Enabled = true,
-        Keybind = "C"
+        Keybind = "Q"
     },
     ["Trigger Bot"] = {
         Enabled = false,
@@ -370,7 +370,7 @@ local _0xHUM = _0xCHAR:WaitForChild("Humanoid")
 local _0xOWS = _0xHUM.WalkSpeed
 local _0xOJP = _0xHUM.JumpPower
 
-local _0xCORRECT = "traced"
+local _0xCORRECT = "mooze"
 local _0xCURCOL = Color3.fromRGB(255, 255, 255)
 local _0xTYPCOL = Color3.fromRGB(128, 128, 128)
 local _0xULEN = 1
@@ -425,7 +425,7 @@ _0xWM.Parent = _0xTBAR
 _0xWM.BackgroundTransparency = 1
 _0xWM.Size = UDim2.new(0, 300, 1, 0)
 _0xWM.Position = UDim2.new(0.5, -150, 0, 0)
-_0xWM.Text = "improved by .gg/traced | " .. _0xEXE
+_0xWM.Text = "improved by stasik | " .. _0xEXE
 _0xWM.Font = Enum.Font.SourceSansBold
 _0xWM.TextColor3 = Color3.fromRGB(255, 255, 255)
 _0xWM.TextSize = 14
