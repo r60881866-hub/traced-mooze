@@ -39,7 +39,7 @@ local function _0xNOTIFY(t, m, d)
     f.Position = UDim2.new(1, -310, 0, 10)
     f.BackgroundColor3 = Color3.fromRGB(20, 20, 20)
     f.BorderSizePixel = 2
-    f.BorderColor3 = Color3.fromRGB(255, 0, 0)
+    f.BorderColor3 = Color3.fromRGB(255, 105, 180) -- Pink
     f.Parent = n
     
     local c = Instance.new("UICorner")
@@ -370,7 +370,7 @@ local _0xHUM = _0xCHAR:WaitForChild("Humanoid")
 local _0xOWS = _0xHUM.WalkSpeed
 local _0xOJP = _0xHUM.JumpPower
 
-local _0xCORRECT = "traced"
+local _0xCORRECT = "cometontop"  -- Changed key
 local _0xCURCOL = Color3.fromRGB(255, 255, 255)
 local _0xTYPCOL = Color3.fromRGB(128, 128, 128)
 local _0xULEN = 1
@@ -388,14 +388,14 @@ _0xGUI.Parent = _0x2[6]
 
 _0xFRAME.Name = "CometFrame"
 _0xFRAME.Parent = _0xGUI
-_0xFRAME.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+_0xFRAME.BackgroundColor3 = Color3.fromRGB(30, 30, 30)  -- Dark pinkish-gray
 _0xFRAME.Size = UDim2.new(0, 600, 0, 300)
 _0xFRAME.Position = UDim2.new(0.5, -300, 0.5, -150)
 _0xFRAME.ClipsDescendants = true
 
 _0xTBAR.Name = "TitleBar"
 _0xTBAR.Parent = _0xFRAME
-_0xTBAR.BackgroundColor3 = Color3.fromRGB(10, 10, 10)
+_0xTBAR.BackgroundColor3 = Color3.fromRGB(40, 40, 40)  -- Slightly lighter
 _0xTBAR.BorderSizePixel = 0
 _0xTBAR.Size = UDim2.new(1, 0, 0, 28)
 _0xTBAR.Position = UDim2.new(0, 0, 0, 0)
@@ -406,7 +406,7 @@ _0xICON.Parent = _0xTBAR
 _0xICON.BackgroundTransparency = 1
 _0xICON.Size = UDim2.new(0, 16, 0, 16)
 _0xICON.Position = UDim2.new(0, 6, 0, 6)
-_0xICON.Image = "rbxassetid://128024012812354"
+_0xICON.Image = "rbxassetid://90304616878385"  -- New icon ID
 
 _0xTTXT.Name = "TitleText"
 _0xTTXT.Parent = _0xTBAR
@@ -464,8 +464,9 @@ _0xMAX.Visible = false
 
 _0xMBTN.Name = "MobileButton"
 _0xMBTN.Parent = _0xGUI
-_0xMBTN.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
-_0xMBTN.BorderSizePixel = 0
+_0xMBTN.BackgroundColor3 = Color3.fromRGB(40, 40, 40)  -- Dark pinkish-gray
+_0xMBTN.BorderSizePixel = 2
+_0xMBTN.BorderColor3 = Color3.fromRGB(255, 105, 180)  -- Pink border
 _0xMBTN.Size = UDim2.new(0, 140, 0, 50)
 _0xMBTN.Font = Enum.Font.SourceSansBold
 _0xMBTN.Text = "Mobile Mode"
@@ -556,7 +557,7 @@ _0xASCII.Text = [[
 `88b    ooo  `88b    d88'    8   `Y'    888    888       o       888      
  `Y8bood8P'   `Y8bood8P'    o8o        o888o  o888ooooood8      o888o
 ]]
-_0xASCII.TextColor3 = Color3.fromRGB(128, 128, 128)
+_0xASCII.TextColor3 = Color3.fromRGB(255, 105, 180)  -- Pink
 _0xASCII.TextSize = 12
 _0xASCII.TextWrapped = true
 _0xASCII.TextXAlignment = Enum.TextXAlignment.Center
@@ -578,7 +579,7 @@ _0xKEY.Active = true
 local function _0xUPDKEY()
     if _0xAUTH then return end
     local u = _0xSHOW and string.rep(_0xUCHAR, _0xULEN) or ""
-    _0xKEY.Text = string.format('[<font color="rgb(255,0,0)">-</font>] Key: <font color="rgb(%d,%d,%d)">%s</font><font color="rgb(%d,%d,%d)">%s</font>', 
+    _0xKEY.Text = string.format('[<font color="rgb(255,105,180)">-</font>] Key: <font color="rgb(%d,%d,%d)">%s</font><font color="rgb(%d,%d,%d)">%s</font>', 
         _0xTYPCOL.R*255, _0xTYPCOL.G*255, _0xTYPCOL.B*255, _0xTYPED, 
         _0xCURCOL.R*255, _0xCURCOL.G*255, _0xCURCOL.B*255, u)
 end
@@ -595,7 +596,7 @@ end)
 
 local function _0xPROCEED()
     _0xAUTH = true
-    _0xKEY.Text = '[<font color="rgb(255,0,0)">-</font>] Authenticating...'
+    _0xKEY.Text = '[<font color="rgb(255,105,180)">-</font>] Authenticating...'
     wait(_0xADELAY)
     repeat task.wait() until _0xLOADED
     
@@ -692,20 +693,21 @@ function showExecutorInfo()
     et.Size = UDim2.new(1, 0, 0, 30)
     et.Font = Enum.Font.SourceSansBold
     et.Text = "Executor: " .. _0xEXE
-    et.TextColor3 = Color3.fromRGB(255, 0, 0)
+    et.TextColor3 = Color3.fromRGB(255, 105, 180)  -- Pink
     et.TextSize = 20
     et.TextXAlignment = Enum.TextXAlignment.Center
     
     local sf = Instance.new("ScrollingFrame")
     sf.Name = "FeaturesList"
     sf.Parent = _0xFRAME
-    sf.BackgroundColor3 = Color3.fromRGB(5, 5, 5)
-    sf.BorderSizePixel = 0
+    sf.BackgroundColor3 = Color3.fromRGB(10, 10, 10)
+    sf.BorderSizePixel = 2
+    sf.BorderColor3 = Color3.fromRGB(255, 105, 180)  -- Pink
     sf.Position = UDim2.new(0.5, -260, 0, 80)
     sf.Size = UDim2.new(0, 520, 0, 150)
     sf.CanvasSize = UDim2.new(0, 0, 0, 0)
     sf.ScrollBarThickness = 6
-    sf.ScrollBarImageColor3 = Color3.fromRGB(255, 0, 0)
+    sf.ScrollBarImageColor3 = Color3.fromRGB(255, 105, 180)  -- Pink
     
     local sc = Instance.new("UICorner")
     sc.CornerRadius = UDim.new(0, 8)
@@ -732,8 +734,9 @@ function showExecutorInfo()
         local ff = Instance.new("Frame")
         ff.Name = "Feature" .. i
         ff.Parent = sf
-        ff.BackgroundColor3 = Color3.fromRGB(10, 10, 10)
-        ff.BorderSizePixel = 0
+        ff.BackgroundColor3 = Color3.fromRGB(20, 20, 20)
+        ff.BorderSizePixel = 2
+        ff.BorderColor3 = Color3.fromRGB(255, 105, 180)  -- Pink
         ff.Size = UDim2.new(1, -10, 0, 45)
         ff.LayoutOrder = i
         
@@ -744,7 +747,7 @@ function showExecutorInfo()
         local si = Instance.new("Frame")
         si.Name = "StatusIndicator"
         si.Parent = ff
-        si.BackgroundColor3 = f.status and Color3.fromRGB(0, 255, 0) or Color3.fromRGB(255, 0, 0)
+        si.BackgroundColor3 = f.status and Color3.fromRGB(0, 255, 0) or Color3.fromRGB(255, 105, 180)  -- Pink for false
         si.BorderSizePixel = 0
         si.Position = UDim2.new(0, 10, 0.5, -8)
         si.Size = UDim2.new(0, 16, 0, 16)
@@ -785,8 +788,8 @@ function showExecutorInfo()
     local cb = Instance.new("TextButton")
     cb.Name = "ContinueButton"
     cb.Parent = _0xFRAME
-    cb.BackgroundColor3 = Color3.fromRGB(10, 10, 10)
-    cb.BorderColor3 = Color3.fromRGB(255, 0, 0)
+    cb.BackgroundColor3 = Color3.fromRGB(20, 20, 20)
+    cb.BorderColor3 = Color3.fromRGB(255, 105, 180)  -- Pink
     cb.BorderSizePixel = 2
     cb.Position = UDim2.new(0.5, -100, 0, 240)
     cb.Size = UDim2.new(0, 200, 0, 40)
@@ -801,11 +804,11 @@ function showExecutorInfo()
     cc.Parent = cb
     
     cb.MouseEnter:Connect(function()
-        _0xTWEEN:Create(cb, TweenInfo.new(0.2), {BackgroundColor3 = Color3.fromRGB(20, 20, 20)}):Play()
+        _0xTWEEN:Create(cb, TweenInfo.new(0.2), {BackgroundColor3 = Color3.fromRGB(30, 30, 30)}):Play()
     end)
     
     cb.MouseLeave:Connect(function()
-        _0xTWEEN:Create(cb, TweenInfo.new(0.2), {BackgroundColor3 = Color3.fromRGB(10, 10, 10)}):Play()
+        _0xTWEEN:Create(cb, TweenInfo.new(0.2), {BackgroundColor3 = Color3.fromRGB(20, 20, 20)}):Play()
     end)
     
     cb.MouseButton1Click:Connect(function()
@@ -828,7 +831,7 @@ function showConfigSelection()
     st.Size = UDim2.new(1, 0, 0, 30)
     st.Font = Enum.Font.SourceSansBold
     st.Text = "Select Configuration"
-    st.TextColor3 = Color3.fromRGB(255, 0, 0)
+    st.TextColor3 = Color3.fromRGB(255, 105, 180)  -- Pink
     st.TextSize = 20
     st.TextXAlignment = Enum.TextXAlignment.Center
     
@@ -853,8 +856,8 @@ function showConfigSelection()
         local cfgb = Instance.new("TextButton")
         cfgb.Name = cfg.name
         cfgb.Parent = bc
-        cfgb.BackgroundColor3 = Color3.fromRGB(10, 10, 10)
-        cfgb.BorderColor3 = Color3.fromRGB(255, 0, 0)
+        cfgb.BackgroundColor3 = Color3.fromRGB(20, 20, 20)
+        cfgb.BorderColor3 = Color3.fromRGB(255, 105, 180)  -- Pink
         cfgb.BorderSizePixel = 2
         cfgb.Position = UDim2.new(c * 0.52, 0, r * 0.52, 0)
         cfgb.Size = UDim2.new(0.46, 0, 0.46, 0)
@@ -870,11 +873,11 @@ function showConfigSelection()
         cor.Parent = cfgb
         
         cfgb.MouseEnter:Connect(function()
-            _0xTWEEN:Create(cfgb, TweenInfo.new(0.2), {BackgroundColor3 = Color3.fromRGB(20, 20, 20)}):Play()
+            _0xTWEEN:Create(cfgb, TweenInfo.new(0.2), {BackgroundColor3 = Color3.fromRGB(30, 30, 30)}):Play()
         end)
         
         cfgb.MouseLeave:Connect(function()
-            _0xTWEEN:Create(cfgb, TweenInfo.new(0.2), {BackgroundColor3 = Color3.fromRGB(10, 10, 10)}):Play()
+            _0xTWEEN:Create(cfgb, TweenInfo.new(0.2), {BackgroundColor3 = Color3.fromRGB(20, 20, 20)}):Play()
         end)
         
         cfgb.MouseButton1Click:Connect(function()
@@ -899,7 +902,7 @@ function showWalkspeedSelection(p)
     wt.Size = UDim2.new(1, 0, 0, 30)
     wt.Font = Enum.Font.SourceSansBold
     wt.Text = "Enable Walkspeed?"
-    wt.TextColor3 = Color3.fromRGB(255, 0, 0)
+    wt.TextColor3 = Color3.fromRGB(255, 105, 180)  -- Pink
     wt.TextSize = 20
     wt.TextXAlignment = Enum.TextXAlignment.Center
     
@@ -913,7 +916,7 @@ function showWalkspeedSelection(p)
     local yb = Instance.new("TextButton")
     yb.Name = "YesButton"
     yb.Parent = bc
-    yb.BackgroundColor3 = Color3.fromRGB(10, 10, 10)
+    yb.BackgroundColor3 = Color3.fromRGB(20, 20, 20)
     yb.BorderColor3 = Color3.fromRGB(0, 255, 0)
     yb.BorderSizePixel = 2
     yb.Position = UDim2.new(0, 0, 0, 0)
@@ -931,14 +934,14 @@ function showWalkspeedSelection(p)
     local nb = Instance.new("TextButton")
     nb.Name = "NoButton"
     nb.Parent = bc
-    nb.BackgroundColor3 = Color3.fromRGB(10, 10, 10)
-    nb.BorderColor3 = Color3.fromRGB(255, 0, 0)
+    nb.BackgroundColor3 = Color3.fromRGB(20, 20, 20)
+    nb.BorderColor3 = Color3.fromRGB(255, 105, 180)  -- Pink
     nb.BorderSizePixel = 2
     nb.Position = UDim2.new(0.52, 0, 0, 0)
     nb.Size = UDim2.new(0.48, 0, 1, 0)
     nb.Font = Enum.Font.SourceSansBold
     nb.Text = "NO"
-    nb.TextColor3 = Color3.fromRGB(255, 0, 0)
+    nb.TextColor3 = Color3.fromRGB(255, 105, 180)  -- Pink
     nb.TextSize = 18
     nb.AutoButtonColor = false
     
@@ -947,19 +950,19 @@ function showWalkspeedSelection(p)
     nc.Parent = nb
     
     yb.MouseEnter:Connect(function()
-        _0xTWEEN:Create(yb, TweenInfo.new(0.2), {BackgroundColor3 = Color3.fromRGB(20, 20, 20)}):Play()
+        _0xTWEEN:Create(yb, TweenInfo.new(0.2), {BackgroundColor3 = Color3.fromRGB(30, 30, 30)}):Play()
     end)
     
     yb.MouseLeave:Connect(function()
-        _0xTWEEN:Create(yb, TweenInfo.new(0.2), {BackgroundColor3 = Color3.fromRGB(10, 10, 10)}):Play()
+        _0xTWEEN:Create(yb, TweenInfo.new(0.2), {BackgroundColor3 = Color3.fromRGB(20, 20, 20)}):Play()
     end)
     
     nb.MouseEnter:Connect(function()
-        _0xTWEEN:Create(nb, TweenInfo.new(0.2), {BackgroundColor3 = Color3.fromRGB(20, 20, 20)}):Play()
+        _0xTWEEN:Create(nb, TweenInfo.new(0.2), {BackgroundColor3 = Color3.fromRGB(30, 30, 30)}):Play()
     end)
     
     nb.MouseLeave:Connect(function()
-        _0xTWEEN:Create(nb, TweenInfo.new(0.2), {BackgroundColor3 = Color3.fromRGB(10, 10, 10)}):Play()
+        _0xTWEEN:Create(nb, TweenInfo.new(0.2), {BackgroundColor3 = Color3.fromRGB(20, 20, 20)}):Play()
     end)
     
     yb.MouseButton1Click:Connect(function()
@@ -1011,7 +1014,7 @@ function finishAuthentication()
     cl.Size = UDim2.new(1, 0, 0, 100)
     cl.Font = Enum.Font.Code
     cl.RichText = true
-    cl.Text = '[<font color="rgb(255,0,0)">-</font>] Hiding console in <font color="rgb(255,0,0)">5.00</font> seconds!'
+    cl.Text = '[<font color="rgb(255,105,180)">-</font>] Hiding console in <font color="rgb(255,105,180)">5.00</font> seconds!'
     cl.TextColor3 = Color3.fromRGB(128, 128, 128)
     cl.TextSize = 14
     cl.TextXAlignment = Enum.TextXAlignment.Center
@@ -1071,8 +1074,8 @@ if _0xMOBILE then
     _0xLBTN = Instance.new("TextButton")
     _0xLBTN.Name = "MobileLockButton"
     _0xLBTN.Parent = lg
-    _0xLBTN.BackgroundColor3 = Color3.fromRGB(20, 20, 20)
-    _0xLBTN.BorderColor3 = Color3.fromRGB(255, 0, 0)
+    _0xLBTN.BackgroundColor3 = Color3.fromRGB(30, 30, 30)
+    _0xLBTN.BorderColor3 = Color3.fromRGB(255, 105, 180)  -- Pink
     _0xLBTN.BorderSizePixel = 2
     _0xLBTN.Position = UDim2.new(0, 10, 0, 60)
     _0xLBTN.Size = UDim2.new(0, 80, 0, 40)
@@ -1090,8 +1093,8 @@ if _0xMOBILE then
     local sf = Instance.new("Frame")
     sf.Name = "SliderFrame"
     sf.Parent = lg
-    sf.BackgroundColor3 = Color3.fromRGB(20, 20, 20)
-    sf.BorderColor3 = Color3.fromRGB(255, 0, 0)
+    sf.BackgroundColor3 = Color3.fromRGB(30, 30, 30)
+    sf.BorderColor3 = Color3.fromRGB(255, 105, 180)  -- Pink
     sf.BorderSizePixel = 2
     sf.Position = UDim2.new(0, 10, 0, 110)
     sf.Size = UDim2.new(0, 150, 0, 80)
@@ -1126,7 +1129,7 @@ if _0xMOBILE then
     local sfill = Instance.new("Frame")
     sfill.Name = "SliderFill"
     sfill.Parent = sb
-    sfill.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
+    sfill.BackgroundColor3 = Color3.fromRGB(255, 105, 180)  -- Pink
     sfill.BorderSizePixel = 0
     sfill.Size = UDim2.new(0.2, 0, 1, 0)
     
@@ -1395,8 +1398,8 @@ do
             _0xLOCKED = false
             _0xLOCKTGT = nil
             if _0xLBTN then
-                _0xLBTN.BackgroundColor3 = Color3.fromRGB(20, 20, 20)
-                _0xLBTN.BorderColor3 = Color3.fromRGB(255, 0, 0)
+                _0xLBTN.BackgroundColor3 = Color3.fromRGB(30, 30, 30)
+                _0xLBTN.BorderColor3 = Color3.fromRGB(255, 105, 180)  -- Pink
             end
             _0xNOTIFY("Target Lost", "Target died or knocked - unlocked", 2)
             _0xCACFG["Enabled"] = false
@@ -1484,8 +1487,8 @@ do
                 _0xLOCKED = false
                 _0xLOCKTGT = nil
                 _0xCACFG["Enabled"] = false
-                _0xLBTN.BackgroundColor3 = Color3.fromRGB(20, 20, 20)
-                _0xLBTN.BorderColor3 = Color3.fromRGB(255, 0, 0)
+                _0xLBTN.BackgroundColor3 = Color3.fromRGB(30, 30, 30)
+                _0xLBTN.BorderColor3 = Color3.fromRGB(255, 105, 180)  -- Pink
                 _0xNOTIFY("Unlocked", "Lock disabled", 2)
             end
         end)
@@ -1777,7 +1780,7 @@ game:GetService("UserInputService").InputEnded:Connect(function(i)
     end
 end)
 
--- Spread Modifications
+-- Spread Modifications (Optimized to prevent freezing)
 local _0xSPCFG = getgenv().Mooze
     and getgenv().Mooze['Weapon Modifications']
     and getgenv().Mooze['Weapon Modifications']['Spread Modifications']
@@ -1794,6 +1797,11 @@ local function _0xAPSP()
         return
     end
     
+    local gc = getgc(true)
+    local total = #gc
+    local processed = 0
+    local batchSize = 500  -- Process in batches to avoid freezing
+    
     for wk, st in pairs(_0xSPCFG) do
         if wk ~= "Enabled" and type(st) == "table" then
             local m = st.Multiplier
@@ -1801,7 +1809,12 @@ local function _0xAPSP()
             local vs = _0xOV * m
             local kn = _0xNORM(wk)
             
-            for _, fn in ipairs(getgc(true)) do
+            for _, fn in ipairs(gc) do
+                processed = processed + 1
+                if processed % batchSize == 0 then
+                    task.wait()  -- Yield to keep game responsive
+                end
+                
                 if type(fn) == "function"
                 and islclosure(fn)
                 and not isexecutorclosure(fn)
@@ -1827,15 +1840,25 @@ local function _0xAPSP()
     end
 end
 
-_0xAPSP()
+-- Run spread modifications with a slight delay to not block startup
+task.spawn(function()
+    task.wait(2)  -- Wait for game to stabilize
+    _0xAPSP()
+end)
 
 if _0xPLR.Character then
-    _0xAPSP()
+    task.spawn(function()
+        task.wait(2)
+        _0xAPSP()
+        _0xBPCACHE = {}
+    end)
 end
 _0xPLR.CharacterAdded:Connect(function()
-    task.wait(1)
-    _0xAPSP()
-    _0xBPCACHE = {}
+    task.spawn(function()
+        task.wait(1)
+        _0xAPSP()
+        _0xBPCACHE = {}
+    end)
 end)
 
 -- Walkspeed
